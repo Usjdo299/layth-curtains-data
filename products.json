@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:44:38.856Z",
+ "updated": "2026-11-28T21:44:43.959Z",
  "products": [
   {
    "id": 1795855817101,
@@ -76,7 +76,7 @@
     250
    ],
    "st": "linen",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": 4,
