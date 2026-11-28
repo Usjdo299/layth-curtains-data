@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:26:17.370Z",
+ "updated": "2026-11-28T08:26:21.222Z",
  "products": [
   {
    "id": 1,
@@ -61,7 +61,7 @@
     250
    ],
    "st": "pleat",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": 7,
